@@ -1,0 +1,7 @@
+
+.streamlit/secrets.toml
+.env
+.aws/
+incidents.db
+__pycache__/
+*.pyc
