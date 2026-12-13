@@ -71,13 +71,13 @@ Set the AWS region to:
 ap-south-1
 ```
 
-Do not upload AWS access keys or secret keys to GitHub.
+.
 
 ### Configure application secrets
 
 Create a `.streamlit` folder in the project directory and add a `secrets.toml` file containing the demo login credentials.
 
-Do not upload this file to GitHub.
+
 
 ### Run the application
 
@@ -100,6 +100,4 @@ streamlit run app.py
 - CloudWatch alarms and alerting.
 - Automated testing and CI/CD integration.
 
-## Author
 
-Developed as an internship project.
